@@ -16,7 +16,6 @@
 
 namespace local_githubinstaller;
 
-
 /**
  * Tests for source validation, without performing network requests.
  *
